@@ -1,0 +1,29 @@
+{
+  "amount": 1000,
+  "currency": "INR",
+  "accept_partial": true,
+  "first_min_partial_amount": 100,
+  "expire_by": 1691097057,
+  "reference_id": "TS1989",
+  "description": "Payment for policy no #23456",
+  "customer": {
+    "name": "Gaurav Kumar",
+    "contact": "+919876543210",
+    "email": "gaurav.kumar@example.com"
+  },
+  "notify": {
+    "sms": true,
+    "email": true,
+    "whatsapp": true
+  },
+  "reminder_enable": true,
+  "notes": [],
+  "callback_url": "https://example-callback-url.com/",
+  "callback_method": "get",
+  "short_url": "https://rzp.io/i/nxrHnLJ",
+  "status": "created",
+  "id": "plink_ExjpAUN3gVHrPJ",
+  "created_at": 1591097057
+}
+
+

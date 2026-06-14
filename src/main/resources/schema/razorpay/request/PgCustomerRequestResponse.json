@@ -1,0 +1,12 @@
+{
+  "id": "cust_R2Se6X5wUMOWWd",
+  "entity": "customer",
+  "name": "pravin kuklare",
+  "email": "pravin.kuklare1@gmail.com",
+  "contact": "9876543222",
+  "gstin": null,
+  "notes": [],
+  "shipping_address": [],
+  "created_at": 1754573300,
+  "fail_existing": "0"
+}
