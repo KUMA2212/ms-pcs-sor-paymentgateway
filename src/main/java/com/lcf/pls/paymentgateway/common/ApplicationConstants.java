@@ -14,6 +14,7 @@ public class ApplicationConstants {
     public static final String CALLBACK_URL = "https://www.google.com/";
     public static final String CALLBACK_METHOD = "get";
     public static final boolean ACCEPT_PARTIAL_PAYMENT_FALSE = false;
+    public static final String RAZORPAY = "RAZORPAY";
 
 
 

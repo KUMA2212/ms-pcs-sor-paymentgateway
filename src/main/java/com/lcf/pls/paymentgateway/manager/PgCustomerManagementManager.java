@@ -37,7 +37,6 @@ public class PgCustomerManagementManager {
 
         String baseUrl = razorPayProperties.getUrl().concat(razorPayProperties.getCreatePgCustomerUrl());
         PgCustomerRequestResponse request = PgManagementMapper.setPgCustomerRequest(customerRequest);
-        System.out.println("request ::" + request);
         PgCustomerRequestResponse response = pgCustomerManagementFacade.createRpCustomer(baseUrl, razorPayProperties.getConnTimeout(), razorPayProperties.getReadTimeout(), encodedToken, request);
         return PgManagementMapper.setPgCustomerResponse(response);
     }

@@ -45,6 +45,7 @@ public class PgManagementFacadeImpl implements PgManagementFacade {
             HttpHeaders headers = new HttpHeaders();
             headers.add(ApplicationConstants.HEADER_ACCEPT, MediaType.APPLICATION_JSON_VALUE);
             headers.add(ApplicationConstants.AUTHORIZATION, encodedToken);
+            headers.add(ApplicationConstants.SORNAME, ApplicationConstants.SORNAME);
 
             response = (String) RestCallChecker.callRestPostService(url,
                     MasterUtils.createRequest(request, headers), String.class, restTemplate, connTimeOut, readTimeOut);
