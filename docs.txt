@@ -1,0 +1,36 @@
+curl --location 'http://localhost:8081/pls/sor/paymentengine/v1/payment/createPayment' \
+--header 'channel: WEB' \
+--header 'pinCodeID: 431101' \
+--header 'serviceType: OLD' \
+--header 'xBusinessTxID: 123456' \
+--header 'xExternalCorrelationId: 123333' \
+--header 'Content-Type: application/json' \
+--data '{
+    "customer_id": "123456",
+    "mobile": 12345678901,
+    "transactionType": "MONTHLY",
+    "paymentDate": "2023-08-18T13:55:54.001Z",
+    "paymentGateway": "Juspay",
+    "paymentGatewayId": "20",
+    "amount": "1.00",
+     "description": "MONTHLY_EMI",
+    "totalAmount": {
+        "amount": "1.00",
+        "units": "INR"
+    },
+    "billDate": "2023-08-18T13:55:54.001Z",
+    "nextBillDate": "2023-08-18T13:55:54.001Z"
+}'
+
+
+
+--------8888888888
+
+
+curl --location 'http://localhost:8081/pls/sor/paymentengine/v1/payment/getPgCustomer/cust_R2Se6X5wUMOWWd' \
+--header 'channel: WEB' \
+--header 'pinCodeID: 431101' \
+--header 'serviceType: OLD' \
+--header 'xBusinessTxID: 123456' \
+--header 'xExternalCorrelationId: 123333' \
+--data ''
